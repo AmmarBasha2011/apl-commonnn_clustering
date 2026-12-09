@@ -1,20 +1,20 @@
 {
-  "name": "commonnn_clustering",
-  "package": "commonnn-clustering",
-  "version": "1.0.0",
-  "title": "مكتبة commonnn_clustering — مكتبة commonnn للغة APL للغة APL",
-  "description": "مكتبة commonnn للغة APL. كلمات عربية للغة APL تلف حزمة commonnn.",
-  "entry": "commonnn_clustering_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "commonnn-clustering"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "commonnn_clustering"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-commonnn_clustering"
+ "name": "commonnn_clustering",
+ "package": "commonnn-clustering",
+ "version": "1.0.0",
+ "title": "مكتبة commonnn_clustering للغة APL",
+ "description": "مكتبة commonnn للغة APL. كلمات عربية للغة APL تلف حزمة commonnn.",
+ "entry": "commonnn_clustering_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "commonnn-clustering"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "commonnn_clustering"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-commonnn_clustering"
 }
